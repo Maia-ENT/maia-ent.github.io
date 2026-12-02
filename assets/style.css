@@ -37,4 +37,11 @@ figcaption{color:var(--mute);font-size:14px;margin-top:6px}
 ol li,ul li{margin:6px 0}
 footer.site{border-top:1px solid var(--line);padding:26px 20px;color:var(--mute);font-size:14px;text-align:center}
 footer.site a{color:var(--mute)}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:22px 0}
+.calc label{display:block;font-weight:600;font-size:15px;margin:14px 0 4px}
+.calc input,.calc select{width:100%;padding:10px 12px;font:inherit;border:1px solid #cfc8bc;border-radius:8px;background:#fff}
+.calc .row{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}@media(max-width:620px){.calc .row{grid-template-columns:1fr}}
+.calc .hint{color:var(--mute);font-size:13px;margin-top:3px}
+.res{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:18px}
+.res table{background:transparent;margin:6px 0}.res td{border-color:#efd6c9}.res .big td{font-weight:800;font-size:18px;color:var(--terra)}
 code{background:#efe9df;padding:1px 6px;border-radius:5px;font-size:15px}
