@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-29",
+  "note": "Written by Claude's scheduled task from the Social queue in the Ops tracker. Jobs with a final status in results.json never run again.",
+  "jobs": [
+    {
+      "id": "2026-12-14-check-q4-guide",
+      "row": "14 Dec Search Console, step 1",
+      "type": "check_url",
+      "url": "https://maia-ent.github.io/guides/q4-2026-tax-returns/"
+    },
+    {
+      "id": "2026-12-14-check-q4-checklist-page",
+      "row": "14 Dec Search Console, step 1",
+      "type": "check_url",
+      "url": "https://maia-ent.github.io/free-q4-checklist/"
+    },
+    {
+      "id": "2026-12-14-gumroad-q4-checklist",
+      "row": "14 Dec Gumroad create product (done by hand by the owner; this checks it)",
+      "type": "gumroad_product",
+      "product": "q4-checklist",
+      "expect": {
+        "published": true
+      }
+    },
+    {
+      "id": "2026-12-14-pin-free-q4-checklist",
+      "row": "14 Dec Pinterest: free Q4 checklist",
+      "type": "pinterest_pin",
+      "requires_jobs": [
+        "2026-12-14-gumroad-q4-checklist"
+      ],
+      "title": "Free Q4 2026 filing checklist for autónomos in Spain (PDF, in English)",
+      "description": "Filing your Q4 2026 taxes in Spain? This free printable checklist for English-speaking autónomos covers the 1 February 2027 deadline, what to gather, step-by-step notes for Modelo 303, 130 and 390, and nine common mistakes. Pay what you want, from €0. General information, not tax advice.",
+      "link": "https://maia-ent.github.io/free-q4-checklist/",
+      "image_url": "https://maia-ent.github.io/assets/pins/free-q4-checklist.png",
+      "board": "Spain freelancer taxes"
+    },
+    {
+      "id": "2026-12-14-pin-q4-returns-guide",
+      "row": "14 Dec Pinterest: Q4 returns guide",
+      "type": "pinterest_pin",
+      "title": "How to file your Q4 2026 tax returns in Spain: Modelo 303, 130 and 390",
+      "description": "Step-by-step English guide for freelancers in Spain filing in January 2027: the Q4 VAT return, the cumulative Modelo 130, the annual Modelo 390 and the 1 February deadline, with a worked example. Made for expats and digital nomads working as autónomos.",
+      "link": "https://maia-ent.github.io/guides/q4-2026-tax-returns/",
+      "image_url": "https://maia-ent.github.io/assets/pins/q4-2026-returns-guide.png",
+      "board": "Spain freelancer taxes"
+    },
+    {
+      "id": "2026-12-14-pin-hard-to-justify-10",
+      "row": "14 Dec Pinterest: hard-to-justify expenses 10%",
+      "type": "pinterest_pin",
+      "title": "Hard-to-justify expenses rise to 10% for 2026: what it means for your Modelo 130",
+      "description": "A November 2026 decree (Real Decreto-ley 43/2026) raises the flat allowance for gastos de difícil justificación from 5% to 10%, up to €3,000, for 2026, and it counts in the Q4 Modelo 130. Plain-English explanation for autónomos in Spain; validated by parliament on 22 December 2026.",
+      "link": "https://maia-ent.github.io/guides/modelo-130-in-english/",
+      "image_url": "https://maia-ent.github.io/assets/pins/hard-to-justify-expenses-10.png",
+      "board": "Spain freelancer taxes"
+    },
+    {
+      "id": "2026-12-14-pin-register-autonomo",
+      "row": "14 Dec Pinterest: register as autónomo",
+      "type": "pinterest_pin",
+      "title": "How to register as an autónomo in Spain: Modelo 036 and RETA, in English",
+      "description": "Becoming self-employed in Spain takes two registrations, both before you start: Modelo 036 with the Agencia Tributaria and the RETA with Social Security. What to prepare, the right order, the choices on the 036 and common mistakes. A plain-English guide for expats and new freelancers.",
+      "link": "https://maia-ent.github.io/guides/register-as-autonomo-spain/",
+      "image_url": "https://maia-ent.github.io/assets/pins/register-as-autonomo.png",
+      "board": "Spain freelancer taxes"
+    },
+    {
+      "id": "2026-12-14-pin-irpf-7-vs-15",
+      "row": "14 Dec Pinterest: 7% or 15% IRPF",
+      "type": "pinterest_pin",
+      "title": "7% or 15% IRPF withholding on your invoices in Spain?",
+      "description": "Freelancers in Spain who invoice Spanish businesses usually have IRPF withheld: 15% normally, 7% in the year you start and the next two. Who qualifies, the statement your client needs, and why withholding changes your cash flow, not your tax. In plain English for autónomos.",
+      "link": "https://maia-ent.github.io/guides/irpf-withholding-7-vs-15/",
+      "image_url": "https://maia-ent.github.io/assets/pins/irpf-withholding-7-vs-15.png",
+      "board": "Spain freelancer taxes"
+    },
+    {
+      "id": "2026-12-21-gumroad-kit-v12",
+      "row": "21 Dec Gumroad replace file (done by hand by the owner; this checks the description)",
+      "type": "gumroad_product",
+      "product": "vqauc",
+      "description_contains": "Version 1.2 (December 2026)",
+      "expect": {
+        "price_cents": 1200,
+        "published": true
+      }
+    },
+    {
+      "id": "2026-12-21-gumroad-january25",
+      "row": "21 Dec Gumroad discount JANUARY25",
+      "type": "gumroad_offer",
+      "product": "vqauc",
+      "code": "JANUARY25",
+      "percent": 25,
+      "start": "2027-01-01",
+      "end": "2027-01-31"
+    },
+    {
+      "id": "2026-12-28-pin-annual-vat-2027",
+      "row": "28 Dec Pinterest: annual VAT return 2027",
+      "type": "pinterest_pin",
+      "requires": [
+        {
+          "url": "https://maia-ent.github.io/guides/annual-vat-return-autonomos-2027/",
+          "contains": "annual"
+        }
+      ],
+      "title": "Annual VAT return for autónomos from 2027: one return instead of four",
+      "description": "Freelancer in Spain with turnover up to €85,000? From 2027 you can choose one annual VAT return instead of four quarterly Modelo 303s. Who can opt in, the March 2027 deadline on Modelo 036, the three fixed advances on 20 April, July and October, and the pros and cons, in plain English. General information, not tax advice.",
+      "link": "https://maia-ent.github.io/guides/annual-vat-return-autonomos-2027/",
+      "image_url": "https://maia-ent.github.io/assets/pins/annual-vat-return-2027.png",
+      "board": "Spain freelancer taxes"
+    },
+    {
+      "id": "2026-12-28-pin-working-from-home",
+      "row": "28 Dec Pinterest: working from home",
+      "type": "pinterest_pin",
+      "requires": [
+        {
+          "url": "https://maia-ent.github.io/guides/working-from-home-expenses-autonomo/"
+        }
+      ],
+      "title": "Working from home as an autónomo in Spain: what you can deduct",
+      "description": "Freelancer working from home in Spain? You can deduct your m² share of rent, IBI and home insurance, 30% of that share for electricity and internet, meals out up to €26.67 a day and private health insurance up to €500 a person. A plain-English guide with a worked example for expats and digital nomads. General information, not tax advice.",
+      "link": "https://maia-ent.github.io/guides/working-from-home-expenses-autonomo/",
+      "image_url": "https://maia-ent.github.io/assets/pins/working-from-home-expenses.png",
+      "board": "Spain freelancer taxes"
+    },
+    {
+      "id": "2026-12-28-pin-calculator-rdl",
+      "row": "28 Dec Pinterest: calculator updated",
+      "type": "pinterest_pin",
+      "requires": [
+        {
+          "url": "https://maia-ent.github.io/tools/quarterly-tax-calculator/",
+          "contains": "Apply Real Decreto-ley 43/2026?"
+        }
+      ],
+      "title": "Free Spain quarterly tax calculator, updated for the 2026 rules (303 + 130)",
+      "description": "Estimate your Q4 2026 Modelo 303 and 130 in English, with the 10% hard-to-justify expenses allowance (up to €3,000) that parliament validated in December 2026, and the 19% rate for 2027. Runs in your browser, nothing stored. Made for English-speaking autónomos, expats and digital nomads in Spain.",
+      "link": "https://maia-ent.github.io/tools/quarterly-tax-calculator/",
+      "image_url": "https://maia-ent.github.io/assets/pins/calculator-rdl-43-2026.png",
+      "board": "Spain freelancer taxes"
+    },
+    {
+      "id": "2026-12-29-sitemap",
+      "row": "14 and 28 Dec Search Console indexing (the API can't request indexing; a sitemap submission does that job)",
+      "type": "sc_sitemap",
+      "sitemap": "https://maia-ent.github.io/sitemap.xml"
+    },
+    {
+      "id": "stats",
+      "row": "Stats, every run",
+      "type": "stats"
+    }
+  ]
+}
