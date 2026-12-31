@@ -2,76 +2,76 @@
   "2026-12-14-check-q4-guide": {
     "status": "ok",
     "note": "https://maia-ent.github.io/guides/q4-2026-tax-returns/ loads",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-14-check-q4-checklist-page": {
     "status": "ok",
     "note": "https://maia-ent.github.io/free-q4-checklist/ loads",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-14-gumroad-q4-checklist": {
     "status": "waiting",
     "note": "Gumroad isn't connected yet (setup guide, step 3)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-14-pin-free-q4-checklist": {
     "status": "waiting",
     "note": "waiting for job 2026-12-14-gumroad-q4-checklist to finish first",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-14-pin-q4-returns-guide": {
     "status": "waiting",
     "note": "Pinterest app is on Trial access, where pins stay private; waiting for Standard access (setup guide, step 5)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-14-pin-hard-to-justify-10": {
     "status": "waiting",
     "note": "Pinterest app is on Trial access, where pins stay private; waiting for Standard access (setup guide, step 5)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-14-pin-register-autonomo": {
     "status": "waiting",
     "note": "Pinterest app is on Trial access, where pins stay private; waiting for Standard access (setup guide, step 5)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-14-pin-irpf-7-vs-15": {
     "status": "waiting",
     "note": "Pinterest app is on Trial access, where pins stay private; waiting for Standard access (setup guide, step 5)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-21-gumroad-kit-v12": {
     "status": "waiting",
     "note": "Gumroad isn't connected yet (setup guide, step 3)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-21-gumroad-january25": {
     "status": "waiting",
     "note": "Gumroad isn't connected yet (setup guide, step 3)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-28-pin-annual-vat-2027": {
     "status": "waiting",
     "note": "Pinterest app is on Trial access, where pins stay private; waiting for Standard access (setup guide, step 5)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-28-pin-working-from-home": {
     "status": "waiting",
     "note": "Pinterest app is on Trial access, where pins stay private; waiting for Standard access (setup guide, step 5)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-28-pin-calculator-rdl": {
     "status": "waiting",
     "note": "Pinterest app is on Trial access, where pins stay private; waiting for Standard access (setup guide, step 5)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "2026-12-29-sitemap": {
     "status": "waiting",
     "note": "Search Console isn't connected yet (setup guide, step 6)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   },
   "stats": {
     "status": "waiting",
     "note": "stats not saved: Search Console isn't connected yet (setup guide, step 6)",
-    "at": "2026-12-29T19:51+01:00"
+    "at": "2026-12-31T14:38+01:00"
   }
 }
